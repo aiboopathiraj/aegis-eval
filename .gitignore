@@ -1,0 +1,15 @@
+/target/
+**/*.rs.bk
+*.whl
+*.so
+*.dylib
+*.pyd
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store

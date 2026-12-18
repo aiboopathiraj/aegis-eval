@@ -1,0 +1,4 @@
+{"id":"qa_norm_1","predicted":"  Paris, France! ","expected":"paris france","mode":"normalized"}
+{"id":"json_fenced_1","predicted":"```json\n{\"status\":\"ok\",\"count\":3}\n```","expected":"{\"status\":\"ok\",\"count\":3}","required_json_paths":["status","count"],"mode":"json"}
+{"id":"tools_parallel_1","predicted_tools":[{"name":"get_weather","arguments":{"city":"Tokyo","unit":"C"}},{"name":"search_flights","arguments":{"to":"HND"}}],"expected_tools":[{"name":"search_flights","arguments":{"to":"HND"}},{"name":"get_weather","arguments":{"city":"Tokyo"}}],"mode":"tool_calls"}
+{"id":"rag_grounded_1","predicted":"Rust guarantees memory safety without a garbage collector [1].","contexts":["Rust provides memory safety without garbage collection via ownership and borrowing."],"mode":"grounding"}
